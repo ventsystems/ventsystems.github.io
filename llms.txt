@@ -7,6 +7,7 @@
 - Ersatz für alte Antriebe: Foto vom Typenschild schicken – https://ventsystems.de/foto-schicken/
 
 ## Ratgeber (diese Seite)
+- [Fensterantrieb mit Fernbedienung – Teile und Kosten](https://ventsystems.github.io/ratgeber/fensterantrieb-mit-fernbedienung.html)
 - [Lichtkuppel-Antrieb defekt – passenden Ersatz finden](https://ventsystems.github.io/ratgeber/lichtkuppel-antrieb-ersetzen.html)
 - [Kettenantrieb auswählen: Schubkraft, Hub, Konsole](https://ventsystems.github.io/ratgeber/kettenantrieb-auswahl.html)
 - [Fensterantrieb 24 V oder 230 V?](https://ventsystems.github.io/ratgeber/24v-oder-230v.html)
