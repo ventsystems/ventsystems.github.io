@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fensterantrieb-Rechner: Schubkraft, Hub, Kabel (kostenlos)</title>
+<meta name="description" content="Kostenloser Open-Source-Rechner: Flügelgewicht, Schubkraft mit Reserve, Hub aus Öffnungswinkel und 24-V-Kabelquerschnitt für Kipp-, Dachfenster und Lichtkuppeln.">
+<link rel="canonical" href="https://ventsystems.github.io/rechner/">
+<meta property="og:title" content="Fensterantrieb-Rechner: Schubkraft, Hub, Kabel (kostenlos)">
+<meta property="og:description" content="Kostenloser Open-Source-Rechner: Flügelgewicht, Schubkraft mit Reserve, Hub aus Öffnungswinkel und 24-V-Kabelquerschnitt für Kipp-, Dachfenster und Lichtkuppeln.">
+<meta property="og:url" content="https://ventsystems.github.io/rechner/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://ventsystems.de/wp-content/uploads/2026/10/Linearantrieb-VS-LA-XXX-2-optimiert-hochaufloesend-scaled.jpg">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+[{"@type": "Organization", "@id": "https://ventsystems.de/#organization", "name": "Vent Systems HDI GmbH", "url": "https://ventsystems.de/", "telephone": "+49 40 50694631", "address": {"@type": "PostalAddress", "streetAddress": "Meiendorfer Mühlenweg 21", "postalCode": "22393", "addressLocality": "Hamburg", "addressCountry": "DE"}, "sameAs": ["https://github.com/ventsystems", "https://ventsystems.github.io/", "https://www.wlw.de/de/firma/vent-systems-hdi-gmbh-22360310", "https://www.youtube.com/@VentSystems-y4k"], "@context": "https://schema.org"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://ventsystems.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Rechner", "item": "https://ventsystems.github.io/rechner/"}]}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "Fensterantrieb-Rechner (Open Source)", "url": "https://ventsystems.github.io/rechner/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Browser", "isAccessibleForFree": true, "license": "https://opensource.org/licenses/MIT", "inLanguage": "de", "description": "Berechnet Flügelgewicht, Schubkraft mit Reserve, Hub aus Öffnungswinkel und Leitungsquerschnitt für 24-V-Fensterantriebe.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": "https://ventsystems.de/#organization"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie viel Kraft braucht ein Fensterantrieb für ein Kippfenster?", "acceptedAnswer": {"@type": "Answer", "text": "Bei senkrechten Kipp- und Klappfenstern gilt die Näherung F = 0,54 × m × g × Hub / Flügelhöhe. Ein Flügel 1000 × 800 mm mit 4-16-4-Verglasung (ca. 17,6 kg) braucht bei 300 mm Hub rund 35 N, mit 30 % Reserve also etwa 50 N Nennkraft. Kleine Kettenantriebe haben meist 250 N und mehr."}}, {"@type": "Question", "name": "Wie berechne ich den Hub aus dem Öffnungswinkel?", "acceptedAnswer": {"@type": "Answer", "text": "Hub = 2 × Flügelhöhe × sin(α/2). 800 mm Flügelhöhe und 20° ergeben rund 278 mm; gewählt wird die nächste verfügbare Hublänge, z. B. 300 mm."}}, {"@type": "Question", "name": "Warum brauchen Dachfenster und Lichtkuppeln mehr Kraft?", "acceptedAnswer": {"@type": "Answer", "text": "Bei geneigten oder waagerechten Flügeln trägt der Antrieb etwa die Hälfte des Gewichts: F = m × g / 2 × cos(Neigung), dazu eine mögliche Schneelast. Deshalb werden für Lichtkuppeln oft Linear- oder Spindelantriebe statt Kettenantriebe verwendet."}}, {"@type": "Question", "name": "Welcher Kabelquerschnitt für 24-V-Fensterantriebe?", "acceptedAnswer": {"@type": "Answer", "text": "Entscheidend ist der Spannungsfall: A = 2 × L × I / (56 × ΔU). Bei 25 m, 2 A und 1,2 V zulässigem Spannungsfall ergeben sich 1,49 mm², gewählt wird 1,5 mm²."}}, {"@type": "Question", "name": "Ab wann sind zwei Antriebe nötig?", "acceptedAnswer": {"@type": "Answer", "text": "Als Faustregel ab etwa 1,5 m Flügelbreite oder wenn der Flügel sich verwindet – dann zwei Antriebe im Synchronbetrieb. Die Kraft teilt sich auf beide Antriebe auf."}}]}, {"@context": "https://schema.org", "@type": "Article", "headline": "Fensterantrieb-Rechner: Schubkraft, Hub und Kabelquerschnitt", "description": "Open-Source-Rechner für Fensterantriebe", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "de", "author": {"@id": "https://ventsystems.de/#organization"}, "publisher": {"@id": "https://ventsystems.de/#organization"}, "mainEntityOfPage": "https://ventsystems.github.io/rechner/"}]
+</script>
+</head>
+<body>
+<header><nav><a href="/">Start</a> · <a href="/produkte.html">Produkte</a> · <a href="/ratgeber/">Ratgeber</a> · <a href="/ratgeber/faq.html">FAQ</a> · <a href="/en/">English</a> · <a href="https://ventsystems.de/">Shop ventsystems.de</a></nav></header>
+<main>
+<h1>Fensterantrieb-Rechner: Schubkraft, Hub und Kabelquerschnitt</h1>
+<div class="k"><strong>Kurz gesagt:</strong> Kraft für Kippfenster ≈ 0,54 × Gewicht × 9,81 × Hub ÷ Flügelhöhe, für Dachfenster ≈ Gewicht × 9,81 ÷ 2 × cos(Neigung), jeweils plus 30 % Reserve. Der Rechner unten macht das automatisch – ohne Anmeldung, die Formeln stehen darunter offen.</div>
+<form id="r" onsubmit="return false" style="display:grid;gap:10px;margin:16px 0;max-width:560px">
+<label>Fensterart <select id="typ"><option value="v">senkrecht: Kipp-, Klapp-, Oberlichtfenster</option><option value="d">geneigt/waagerecht: Dachfenster, Lichtkuppel</option></select></label>
+<label>Flügelbreite (mm) <input id="b" type="number" value="1000" min="100"></label>
+<label>Flügelhöhe (mm) <input id="h" type="number" value="800" min="100"></label>
+<label>Glasaufbau <select id="g"><option value="8">4-16-4 (2-fach, 8 mm Glas)</option><option value="12">4-14-4-14-4 (3-fach, 12 mm Glas)</option><option value="6">6 mm Einfachglas</option><option value="10">VSG 2 × 5 mm (10 mm)</option></select></label>
+<label>Flügelgewicht bekannt? (kg, leer = schätzen) <input id="m" type="number" min="0" step="0.1"></label>
+<label>Öffnungswinkel (°) <input id="w" type="number" value="20" min="1" max="90"> <small>oder Hub direkt (mm):</small> <input id="hub" type="number" min="0" placeholder="leer = aus Winkel"></label>
+<label id="nl">Neigung zur Waagerechten (°, nur Dachfenster) <input id="n" type="number" value="0" min="0" max="80"></label>
+<label>Schneelast (kN/m², nur Dachfenster, 0 = ohne) <input id="q" type="number" value="0" min="0" step="0.05"></label>
+<label>Reserve <select id="res"><option value="1.2">+20 %</option><option value="1.3" selected>+30 % (normal)</option><option value="1.5">+50 % (Wind, alte Beschläge)</option></select></label>
+</form>
+<div id="out" class="k" aria-live="polite"></div>
+<h2>Leitungsquerschnitt 24 V</h2>
+<form onsubmit="return false" style="display:grid;gap:10px;max-width:560px">
+<label>Einfache Leitungslänge (m) <input id="L" type="number" value="25" min="1"></label>
+<label>Strom aller Antriebe an der Leitung (A) <input id="I" type="number" value="2" min="0.1" step="0.1"></label>
+<label>Zulässiger Spannungsfall (V) <input id="U" type="number" value="1.2" min="0.1" step="0.1"></label>
+</form>
+<div id="out2" class="k" aria-live="polite"></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},f=function(x,d){return x.toLocaleString('de-DE',{maximumFractionDigits:d||0,minimumFractionDigits:d||0})};
+var STD=[100,150,200,250,300,350,400,500,600,750,1000];
+function calc(){
+ var b=+$('b').value/1000,h=+$('h').value/1000,typ=$('typ').value,g=+$('g').value,res=+$('res').value;
+ var m=+$('m').value; var est=!(m>0); if(est) m=b*h*g*2.5*1.1;
+ var a=+$('w').value*Math.PI/180, hub=+$('hub').value; var hubCalc=2*h*1000*Math.sin(a/2); if(!(hub>0)) hub=hubCalc;
+ var std=STD.filter(function(s){return s>=hub})[0]||hub;
+ var F,way;
+ if(typ==='v'){F=0.54*m*9.81*(std/1000)/h; way='0,54 × '+f(m,1)+' kg × 9,81 × '+f(std)+' mm / '+f(h*1000)+' mm';}
+ else{var n=+$('n').value*Math.PI/180,q=+$('q').value; F=m*9.81/2*Math.cos(n)+q*1000*b*h/2*Math.cos(n); way=f(m,1)+' kg × 9,81 / 2 × cos('+$('n').value+'°)'+(q>0?' + '+f(q,2)+' kN/m² × '+f(b*h,2)+' m² / 2 × cos':'');}
+ var Fr=Math.ceil(F*res/10)*10;
+ var two=b>=1.5;
+ $('out').innerHTML='<p><strong>Flügelgewicht:</strong> '+f(m,1)+' kg'+(est?' (geschätzt: Fläche × Glasdicke × 2,5 kg/(m²·mm) × 1,1)':'')+'<br>'+
+ '<strong>Hub:</strong> '+f(hubCalc)+' mm aus Winkel → gewählte Hublänge <strong>'+f(std)+' mm</strong><br>'+
+ '<strong>Benötigte Kraft:</strong> '+f(F)+' N ('+way+')<br>'+
+ '<strong>Empfohlene Nennkraft mit Reserve:</strong> <span style="font-size:1.25em">'+f(Fr)+' N</span>'+(two?'<br><strong>Hinweis:</strong> Flügelbreite ab 1,5 m – zwei Antriebe im Synchronbetrieb einplanen (je ca. '+f(Math.ceil(Fr/2/10)*10)+' N).':'')+'</p>'+
+ '<p>Passende Antriebe mit Preisen zeigt der <a href="https://ventsystems.de/fensterantrieb-rechner/">vollständige Rechner auf ventsystems.de</a>.</p>';
+ var L=+$('L').value,I=+$('I').value,U=+$('U').value,A=2*L*I/(56*U),S=[0.75,1.5,2.5,4,6,10],As=S.filter(function(s){return s>=A})[0]||A;
+ $('out2').innerHTML='<p>A = 2 × '+f(L)+' m × '+f(I,1)+' A / (56 × '+f(U,1)+' V) = <strong>'+f(A,2)+' mm²</strong> → gewählt <strong>'+f(As,2)+' mm²</strong></p>';
+}
+document.querySelectorAll('input,select').forEach(function(e){e.addEventListener('input',calc)});calc();
+})();
+</script>
+<noscript><p>Der Rechner braucht JavaScript. Die Formeln stehen unten – oder nutzen Sie den <a href="https://ventsystems.de/fensterantrieb-rechner/">Rechner auf ventsystems.de</a>.</p></noscript>
+<h2>So wird gerechnet</h2>
+<ol>
+<li><strong>Flügelgewicht:</strong> m ≈ Breite × Höhe × Glasdicke × 2,5 kg/(m²·mm) × 1,1 (Rahmenzuschlag).</li>
+<li><strong>Senkrechte Fenster:</strong> F ≈ 0,54 × m × g × Hub / Flügelhöhe (g = 9,81 m/s²).</li>
+<li><strong>Dachfenster, Lichtkuppeln:</strong> F ≈ m × g / 2 × cos(Neigung), Schneelast q × Fläche / 2 × cos(Neigung) zusätzlich.</li>
+<li><strong>Hub:</strong> Hub = 2 × Flügelhöhe × sin(α/2), aufgerundet auf die nächste übliche Hublänge.</li>
+<li><strong>Reserve:</strong> Nennkraft = Kraft × 1,2 / 1,3 / 1,5, aufgerundet auf 10 N.</li>
+<li><strong>24-V-Leitung:</strong> A = 2 × L × I / (56 × ΔU).</li>
+</ol>
+<p>Vereinfachte Hebelbetrachtung für die natürliche Lüftung; Wind- und Dichtungskräfte sind nicht enthalten. Vorabschätzung – ersetzt keine Auslegung durch Hersteller oder Fachplaner. Für Rauch- und Wärmeabzug (RWA) ist eine projektbezogene Berechnung nötig.</p>
+<p><strong>Quelltext frei nutzbar:</strong> Rechner und Formeln stehen unter MIT-Lizenz im Repository <a href="https://github.com/ventsystems/ventsystems.github.io">github.com/ventsystems/ventsystems.github.io</a> – Einbinden und Verlinken ausdrücklich erwünscht.</p>
+<h2>Weiterlesen</h2>
+<ul>
+<li><a href="https://ventsystems.de/fensterantrieb-rechner/">Vollständiger Rechner mit Produktvorschlägen und PDF</a></li>
+<li><a href="/ratgeber/kettenantrieb-auswahl.html">Kettenantrieb auswählen</a> · <a href="/ratgeber/lichtkuppel-antrieb-ersetzen.html">Lichtkuppel-Antrieb ersetzen</a> · <a href="/ratgeber/24v-oder-230v.html">24 V oder 230 V</a></li>
+<li><a href="https://ventsystems.de/lexikon/glasaufbau/">Lexikon: Glasaufbau und Glasgewicht</a> · <a href="https://ventsystems.de/lexikon/reserve-sicherheitszuschlag/">Lexikon: Reserve</a></li>
+</ul>
+<h2>Häufige Fragen</h2><h3>Wie viel Kraft braucht ein Fensterantrieb für ein Kippfenster?</h3><p>Bei senkrechten Kipp- und Klappfenstern gilt die Näherung F = 0,54 × m × g × Hub / Flügelhöhe. Ein Flügel 1000 × 800 mm mit 4-16-4-Verglasung (ca. 17,6 kg) braucht bei 300 mm Hub rund 35 N, mit 30 % Reserve also etwa 50 N Nennkraft. Kleine Kettenantriebe haben meist 250 N und mehr.</p><h3>Wie berechne ich den Hub aus dem Öffnungswinkel?</h3><p>Hub = 2 × Flügelhöhe × sin(α/2). 800 mm Flügelhöhe und 20° ergeben rund 278 mm; gewählt wird die nächste verfügbare Hublänge, z. B. 300 mm.</p><h3>Warum brauchen Dachfenster und Lichtkuppeln mehr Kraft?</h3><p>Bei geneigten oder waagerechten Flügeln trägt der Antrieb etwa die Hälfte des Gewichts: F = m × g / 2 × cos(Neigung), dazu eine mögliche Schneelast. Deshalb werden für Lichtkuppeln oft Linear- oder Spindelantriebe statt Kettenantriebe verwendet.</p><h3>Welcher Kabelquerschnitt für 24-V-Fensterantriebe?</h3><p>Entscheidend ist der Spannungsfall: A = 2 × L × I / (56 × ΔU). Bei 25 m, 2 A und 1,2 V zulässigem Spannungsfall ergeben sich 1,49 mm², gewählt wird 1,5 mm².</p><h3>Ab wann sind zwei Antriebe nötig?</h3><p>Als Faustregel ab etwa 1,5 m Flügelbreite oder wenn der Flügel sich verwindet – dann zwei Antriebe im Synchronbetrieb. Die Kraft teilt sich auf beide Antriebe auf.</p>
+</main>
+<footer><p><strong>Vent Systems HDI GmbH</strong> · Meiendorfer Mühlenweg 21 · 22393 Hamburg · Tel. 040 50694631 (Mo–Fr 8–17 Uhr) · WhatsApp 0176 57801935 · <a href="https://ventsystems.de/kontakt/">Kontakt</a><br>Shop und Beratung: <a href="https://ventsystems.de/">ventsystems.de</a> · <a href="https://ventsystems.de/ueber-uns/">Über uns</a> · <a href="https://ventsystems.de/gewerbekunden/">Gewerbekunden</a> · Stand: 10.12.2026</p></footer>
+</body>
+</html>
