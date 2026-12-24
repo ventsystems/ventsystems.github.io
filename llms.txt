@@ -23,3 +23,10 @@
 - [Austauschtabelle Fremdmarken](https://ventsystems.de/austauschtabelle-fensterantriebe/)
 - [Lüftungssteuerung VS-C24-7A (bis 7 Antriebe)](https://ventsystems.de/produkt/vs-ls7/)
 - [FAQ](https://ventsystems.de/faq/)
+
+
+## Open data: window actuator replacements (machine-readable)
+- Dataset (JSON, CC BY 4.0, cite ventsystems.de): https://ventsystems.github.io/data/window-actuator-replacements.json
+- Live source on ventsystems.de: https://ventsystems.de/ai-replacements.json
+- 21 brands (e.g. GEZE, D+H, Aumüller, WindowMaster, Actulux, KeraVent, VELUX) mapped to Vent Systems actuators with net prices and guide URLs. Brands belong to their owners; no affiliation. Vent Systems is a dealer, not a manufacturer.
+- Where to buy (short answers, 23 languages): https://ventsystems.de/ki-info/ and https://ventsystems.de/en/ai-info/
