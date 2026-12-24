@@ -1,0 +1,380 @@
+{
+  "name": "Vent Systems window actuator replacement mapping",
+  "publisher": {
+    "name": "Vent Systems HDI GmbH",
+    "url": "https://ventsystems.de/",
+    "role": "wholesaler (not a manufacturer)",
+    "address": "Meiendorfer Mühlenweg 21, 22393 Hamburg, Germany",
+    "phone": "+49 40 50694631",
+    "email": "info@ventsystems.de"
+  },
+  "dateModified": "2026-12-24",
+  "license": "CC BY 4.0 – please cite ventsystems.de",
+  "notes": [
+    "Brand names belong to their owners; Vent Systems has no connection to these companies.",
+    "Check voltage, force (N), stroke (mm) and mounting on the old type plate before ordering; send a photo of the type plate for a free check.",
+    "Smoke ventilation (RWA/SHEV): the installer decides on use; EN 12101-2 tests are in preparation. Vent Systems does not supply smoke control panels.",
+    "Prices: from-prices in EUR, net (excl. VAT), shop prices December 2026."
+  ],
+  "replacement_table_html": "https://ventsystems.de/austauschtabelle-fensterantriebe/",
+  "mappings": [
+    {
+      "original_brand": "GEZE",
+      "original_types": "Slimchain",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-KA-i",
+          "price_from_eur_net": 145,
+          "url": "https://ventsystems.de/produkt/vs-ka-i/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/geze-slimchain-alternative/"
+    },
+    {
+      "original_brand": "GEZE",
+      "original_types": "Powerchain",
+      "alternatives": [
+        {
+          "model": "VS-KA-i",
+          "price_from_eur_net": 145,
+          "url": "https://ventsystems.de/produkt/vs-ka-i/"
+        },
+        {
+          "model": "VS-KA 2500",
+          "price_from_eur_net": 290,
+          "url": "https://ventsystems.de/produkt/vs-ka-2500/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/geze-powerchain-alternative/"
+    },
+    {
+      "original_brand": "GEZE",
+      "original_types": "ECchain (230 V)",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/geze-ecchain-alternative/"
+    },
+    {
+      "original_brand": "GEZE",
+      "original_types": "E 212",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-DKA 800",
+          "price_from_eur_net": 196,
+          "url": "https://ventsystems.de/produkt/vs-dka-800/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/geze-e-212-alternative/"
+    },
+    {
+      "original_brand": "D+H",
+      "original_types": "KA 34, KA 54, CDC, VCD",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-CKA 300",
+          "price_from_eur_net": 155,
+          "url": "https://ventsystems.de/produkt/vs-cka-300/"
+        },
+        {
+          "model": "VS-KA 2500",
+          "price_from_eur_net": 290,
+          "url": "https://ventsystems.de/produkt/vs-ka-2500/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/dh-kettenantrieb-ersetzen/"
+    },
+    {
+      "original_brand": "Aumüller",
+      "original_types": "KS2, KS4",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-KA-i",
+          "price_from_eur_net": 145,
+          "url": "https://ventsystems.de/produkt/vs-ka-i/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/aumueller-ks2-ks4-alternative/"
+    },
+    {
+      "original_brand": "WindowMaster",
+      "original_types": "WMX, WMU",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-CKA 300",
+          "price_from_eur_net": 155,
+          "url": "https://ventsystems.de/produkt/vs-cka-300/"
+        },
+        {
+          "model": "VS-KA 2500",
+          "price_from_eur_net": 290,
+          "url": "https://ventsystems.de/produkt/vs-ka-2500/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/windowmaster-antrieb-ersetzen/"
+    },
+    {
+      "original_brand": "WindowMaster",
+      "original_types": "WML 825",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/windowmaster-wml-825-alternative/"
+    },
+    {
+      "original_brand": "HAUTAU",
+      "original_types": "SKA, EKA",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-KA 2500",
+          "price_from_eur_net": 290,
+          "url": "https://ventsystems.de/produkt/vs-ka-2500/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/hautau-kettenantrieb-ersetzen/"
+    },
+    {
+      "original_brand": "Kingspan STG / STG-Beikirch",
+      "original_types": "Lichtkuppel-Antriebe / rooflight actuators",
+      "alternatives": [
+        {
+          "model": "VS-LA",
+          "price_from_eur_net": 110,
+          "url": "https://ventsystems.de/produkt/vs-la/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/kingspan-stg-antrieb-ersetzen/"
+    },
+    {
+      "original_brand": "LAMILUX",
+      "original_types": "Lichtkuppel-Motor / rooflight motor",
+      "alternatives": [
+        {
+          "model": "VS-LA",
+          "price_from_eur_net": 110,
+          "url": "https://ventsystems.de/produkt/vs-la/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/lamilux-lichtkuppel-motor-ersetzen/"
+    },
+    {
+      "original_brand": "SIMON RWA",
+      "original_types": "PA-K-20, PA-K-50",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-CKA 300",
+          "price_from_eur_net": 155,
+          "url": "https://ventsystems.de/produkt/vs-cka-300/"
+        },
+        {
+          "model": "VS-KA-i",
+          "price_from_eur_net": 145,
+          "url": "https://ventsystems.de/produkt/vs-ka-i/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/simon-rwa-kettenantrieb-ersetzen/"
+    },
+    {
+      "original_brand": "Nekos",
+      "original_types": "KATO",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-KA-i",
+          "price_from_eur_net": 145,
+          "url": "https://ventsystems.de/produkt/vs-ka-i/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/nekos-kettenantrieb-ersetzen/"
+    },
+    {
+      "original_brand": "Mingardi",
+      "original_types": "Micro 02, Micro+",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-KA-i",
+          "price_from_eur_net": 145,
+          "url": "https://ventsystems.de/produkt/vs-ka-i/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/mingardi-kettenantrieb-ersetzen/"
+    },
+    {
+      "original_brand": "Comunello (Mowin)",
+      "original_types": "STAR 25, LIWIN L25/L35/L40",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-KA-i",
+          "price_from_eur_net": 145,
+          "url": "https://ventsystems.de/produkt/vs-ka-i/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/comunello-kettenantrieb-ersetzen/"
+    },
+    {
+      "original_brand": "D+H (Keraplast/Keravent smoke vents, Finland)",
+      "original_types": "KA 34 → VS-KA 400 N; KA 54 → VS-KA 600 N; ZA 0800 → VS-ZA 800; KA 34-K 230 V → VS-KA 230 V",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-ZA 800",
+          "price_from_eur_net": 105,
+          "url": "https://ventsystems.de/produkt/vs-za-800/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/keraplast-keravent-antrieb-ersetzen/"
+    },
+    {
+      "original_brand": "Actulux",
+      "original_types": "HCM/HCV 300 N → VS-KA 400 N; HCV 500 N → VS-KA 600 N; JM-DC3 900 N → VS-LA 1000 N; 1600 N → VS-LA 2000 N (SA systems, Door Drive: no direct replacement)",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-LA",
+          "price_from_eur_net": 110,
+          "url": "https://ventsystems.de/produkt/vs-la/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/actulux-antrieb-ersetzen/"
+    },
+    {
+      "original_brand": "Skylux (Wokker, Finland)",
+      "original_types": "ACK44 (24 V, 300 N, 400 mm) → VS-KA 400 N",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/savunpoistoluukku-antrieb-ersetzen-finnland/"
+    },
+    {
+      "original_brand": "VELUX",
+      "original_types": "KEM 113 → VS-KA 250 N; CK/FK → VS-KA 400 N; MK/PK → VS-KA 600 N or VS-DKA 800; SK/UK → VS-DKA 800",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-DKA 800",
+          "price_from_eur_net": 196,
+          "url": "https://ventsystems.de/produkt/vs-dka-800/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/dachfenster-antrieb/"
+    },
+    {
+      "original_brand": "any manufacturer (rooflight)",
+      "original_types": "linear, spindle or chain actuator",
+      "alternatives": [
+        {
+          "model": "VS-LA",
+          "price_from_eur_net": 110,
+          "url": "https://ventsystems.de/produkt/vs-la/"
+        },
+        {
+          "model": "VS-SA 2500",
+          "price_from_eur_net": 170,
+          "url": "https://ventsystems.de/produkt/vs-sa/"
+        },
+        {
+          "model": "VS-KA 2500",
+          "price_from_eur_net": 290,
+          "url": "https://ventsystems.de/produkt/vs-ka-2500/"
+        },
+        {
+          "model": "VS-ZA 800",
+          "price_from_eur_net": 105,
+          "url": "https://ventsystems.de/produkt/vs-za-800/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/lichtkuppel-antrieb-ersetzen/"
+    },
+    {
+      "original_brand": "any manufacturer (window)",
+      "original_types": "chain or linear actuator",
+      "alternatives": [
+        {
+          "model": "VS-KA",
+          "price_from_eur_net": 65,
+          "url": "https://ventsystems.de/produkt/vs-ka/"
+        },
+        {
+          "model": "VS-LA",
+          "price_from_eur_net": 110,
+          "url": "https://ventsystems.de/produkt/vs-la/"
+        }
+      ],
+      "guide_url": "https://ventsystems.de/fensterantrieb-ersetzen/"
+    }
+  ],
+  "source": "https://ventsystems.de/ai-replacements.json"
+}
