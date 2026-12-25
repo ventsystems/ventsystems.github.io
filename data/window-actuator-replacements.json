@@ -8,7 +8,7 @@
     "phone": "+49 40 50694631",
     "email": "info@ventsystems.de"
   },
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "license": "CC BY 4.0 – please cite ventsystems.de",
   "notes": [
     "Brand names belong to their owners; Vent Systems has no connection to these companies.",
@@ -177,7 +177,7 @@
       "alternatives": [
         {
           "model": "VS-LA",
-          "price_from_eur_net": 110,
+          "price_from_eur_net": 126,
           "url": "https://ventsystems.de/produkt/vs-la/"
         }
       ],
@@ -189,7 +189,7 @@
       "alternatives": [
         {
           "model": "VS-LA",
-          "price_from_eur_net": 110,
+          "price_from_eur_net": 126,
           "url": "https://ventsystems.de/produkt/vs-la/"
         }
       ],
@@ -279,7 +279,7 @@
         },
         {
           "model": "VS-ZA 800",
-          "price_from_eur_net": 105,
+          "price_from_eur_net": 146,
           "url": "https://ventsystems.de/produkt/vs-za-800/"
         }
       ],
@@ -296,7 +296,7 @@
         },
         {
           "model": "VS-LA",
-          "price_from_eur_net": 110,
+          "price_from_eur_net": 126,
           "url": "https://ventsystems.de/produkt/vs-la/"
         }
       ],
@@ -337,12 +337,12 @@
       "alternatives": [
         {
           "model": "VS-LA",
-          "price_from_eur_net": 110,
+          "price_from_eur_net": 126,
           "url": "https://ventsystems.de/produkt/vs-la/"
         },
         {
           "model": "VS-SA 2500",
-          "price_from_eur_net": 170,
+          "price_from_eur_net": null, "price_on_request": true,
           "url": "https://ventsystems.de/produkt/vs-sa/"
         },
         {
@@ -352,7 +352,7 @@
         },
         {
           "model": "VS-ZA 800",
-          "price_from_eur_net": 105,
+          "price_from_eur_net": 146,
           "url": "https://ventsystems.de/produkt/vs-za-800/"
         }
       ],
@@ -369,7 +369,7 @@
         },
         {
           "model": "VS-LA",
-          "price_from_eur_net": 110,
+          "price_from_eur_net": 126,
           "url": "https://ventsystems.de/produkt/vs-la/"
         }
       ],
